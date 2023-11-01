@@ -2,7 +2,7 @@
 
 * :clipboard: [Ontwerpen](https://github.com/Tolga1999/choices-choices-the-tech-stack/wiki/2.-Ontwerpen)
 
-* :wrench: [Bouwen](https://github.com/Tolga1999/choices-choices-the-tech-stack/3.-Bouwen)
+* :wrench: [Bouwen](https://github.com/Tolga1999/choices-choices-the-tech-stack/wiki/3.-Bouwen)
 
 * :gem: [Integreren](https://github.com/Tolga1999/choices-choices-the-tech-stack/wiki/4.-Integreren)
 
